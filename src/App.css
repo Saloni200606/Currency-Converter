@@ -1,0 +1,103 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card */
+.card {
+  position: relative;
+  width: 380px;
+  padding: 25px 20px 60px;
+
+  background: #ffffff;
+  border-radius: 20px;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Logo */
+.card img {
+  margin-bottom: 10px;
+}
+
+/* Heading */
+.heading {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Container */
+.curr-exchange {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input container */
+.inp-container {
+  text-align: left;
+}
+
+/* Labels */
+.input-label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Input + Select */
+.input-field {
+  width: 100%;
+  padding: 10px 12px;
+
+  border-radius: 10px;
+  border: 1px solid #ccc;
+
+  font-size: 15px;
+  outline: none;
+
+  transition: 0.3s;
+}
+
+/* Focus effect */
+.input-field:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* Output (bottom-left) */
+.output {
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+
+  font-size: 16px;
+  color: #333;
+}
+
+/* Highlight result */
+.output b {
+  color: #667eea;
+}
+
+/* Optional hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
